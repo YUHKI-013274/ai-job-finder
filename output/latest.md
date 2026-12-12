@@ -1,14 +1,35 @@
 # 今日の応募候補
 
-**日付**: 2026/12/11
+**日付**: 2026/12/13
 
-今日の最優先応募(S) 0件 / 優先応募(A) 2件 / 🔥高単価チャレンジ 8件 / 🌱通常チャレンジ 9件 / ❓確認候補 6件 / 見送り 314件 / 不足資産 4件
+今日の最優先応募(S) 0件 / 優先応募(A) 2件 / 🔥高単価チャレンジ 7件 / 🌱通常チャレンジ 0件 / ❓確認候補 5件 / 見送り 235件 / 不足資産 2件
 
-保留 0件 / 除外 314件
+保留 0件 / 除外 235件
 
 ## 🎯 今日応募すべき案件（今すぐ応募、最大5件。無理な枠埋めはしません）
 
-### 1. 専属ドライバー★完全未経験歓迎★1日の実働3～5時間ほど★待機時間自由！副業もOK★都内中心★長距離なし★業務委託自己PR不要
+### 1. 【継続案件】経済系YouTubeチャンネルの動画用AI画像生成をお任せできる方を募集！
+
+- URL: https://crowdworks.jp/public/jobs/13656694
+- 報酬: 100,000円
+- ランク: **A**（証拠の強さ: 強い代替証明）
+- 職能一致度: ★★★★☆
+- この案件を選ぶ理由:
+  ★★★★★ 採用理由の証拠が強い（強い代替証明）
+  ★★★★★ 画像制作ページを営業資料にできる
+  ★★★★★ 高単価案件
+  ★★★★★ 長期的な営業資産になりやすい
+  ★★★★★ AI活用経験をアピールできる
+  ★★★★☆ 画像制作案件
+  ★★★★☆ 継続案件の可能性
+- 提案文の軸:
+  Canva・AI画像生成を使った情報設計型のビジュアル制作
+  → 「AI画像生成」に必要な情報を整理し、伝わる構成のビジュアルを制作できます
+  → 情報設計に基づいたビジュアルで、伝わりやすさと再利用性の高い制作物を提供できます
+
+---
+
+### 2. 専属ドライバー★完全未経験歓迎★1日の実働3～5時間ほど★待機時間自由！副業もOK★都内中心★長距離なし★業務委託自己PR不要
 
 - URL: https://crowdworks.jp/public/jobs/13646776
 - 報酬: 200,000円
@@ -28,74 +49,18 @@
 
 ---
 
-### 2. 【実務未経験OK・リモート】旅行サイトの一覧に「エリア・季節」の絞り込みボタンをつける作業（AI活用歓迎）
+### 3. 美容に関するWebメディアのライター募集
 
-- URL: https://crowdworks.jp/public/jobs/13654590
-- 報酬: 11,000円
-- ランク: **A**（証拠の強さ: 強い代替証明）
-- 職能一致度: ★★☆☆☆
-- この案件を選ぶ理由:
-  ★★★★★ 高単価案件
-  ★★★★☆ 長期的な営業資産になりやすい
-  ★★★☆☆ AI活用経験をアピールできる
-  ★★★☆☆ 未経験・初心者歓迎
-  ★★☆☆☆ その他
-  ★☆☆☆☆ 採用理由の証拠が強い（強い代替証明）
-- 提案文の軸:
-  リサーチに基づく構成力・情報整理力
-  → この案件のテーマの要件を整理し、目的に合った成果物として仕上げます
-  → 要件と目的を明確にした上で、実務で使える成果物を提供できます
-
----
-
-### 3. 在宅フルリモートで、kintone（キントーン）の運用保守・業務改善ができる方を募集します！
-
-- URL: https://crowdworks.jp/public/jobs/13654370
-- 報酬: 1,500円
-- ランク: **B**（証拠の強さ: 直接証明）
-- 職能一致度: ★★★★☆
-- この案件を選ぶ理由:
-  ★★★★★ 採用理由の証拠が強い（直接証明）
-  ★★★★★ AI活用・業務改善ページを営業資料にできる
-  ★★★★☆ AI活用・業務改善案件
-  ★★★☆☆ AI活用経験をアピールできる
-- 提案文の軸:
-  業務改善・マニュアル化・仕組み化の実務経験 × 飲食店舗運営・マネジメント22年の現場経験
-  → 「業務改善」を業務フローに落とし込み、現場で運用できる形に仕組み化できます
-  → 属人化しない仕組みとして残るため、継続的な業務効率化につながります
-
----
-
-### 4. 【20代のリアルな働き方🌿】社会人経験を活かした記事執筆！新しいことに挑戦したい20代の方歓迎✨
-
-- URL: https://crowdworks.jp/public/jobs/13654377
-- 報酬: 30,000円
-- ランク: **B**（証拠の強さ: 強い代替証明）
-- 職能一致度: ★★★★★
-- この案件を選ぶ理由:
-  ★★★★★ ライティング案件
-  ★★★★★ 採用理由の証拠が強い（強い代替証明）
-  ★★★★★ ライティングページを営業資料にできる
-  ★★★★★ 高単価案件
-- 提案文の軸:
-  ライティング実績（SEO記事・比較記事・商品レビューの自主制作）
-  → 「記事執筆」に沿って、検索意図と読者像を踏まえた記事構成・執筆を担当できます
-  → 検索・読者導線を意識した記事で、集客につながるコンテンツ資産を残せます
-
----
-
-### 5. 会社員からフリーランスへ🚀旅と働き方を発信するWebライター募集！【完全在宅】
-
-- URL: https://crowdworks.jp/public/jobs/13655212
-- 報酬: 30,000円
+- URL: https://crowdworks.jp/public/jobs/13658603
+- 報酬: 10,000円
 - ランク: **B**（証拠の強さ: 強い代替証明）
 - 職能一致度: ★★★★★
 - この案件を選ぶ理由:
   ★★★★★ ライティング案件
   ★★★★★ 高単価案件
-  ★★★☆☆ 採用理由の証拠が強い（強い代替証明）
-  ★★★☆☆ ライティングページを営業資料にできる
   ★★☆☆☆ AI活用経験をアピールできる
+  ★☆☆☆☆ 採用理由の証拠が強い（強い代替証明）
+  ★☆☆☆☆ ライティングページを営業資料にできる
 - 提案文の軸:
   ライティング実績（SEO記事・比較記事・商品レビューの自主制作）
   → 「ライター」に沿って、検索意図と読者像を踏まえた記事構成・執筆を担当できます
@@ -103,9 +68,21 @@
 
 ---
 
-## 📋 今すぐ応募（全5件）
+## 📋 今すぐ応募（全3件）
 
-1. [A] 専属ドライバー★完全未経験歓迎★1日の実働3～5時間ほど★待機時間自由！副業もOK★都内中心★長距離なし★業務委託自己PR不要
+1. [A] 【継続案件】経済系YouTubeチャンネルの動画用AI画像生成をお任せできる方を募集！
+   URL: https://crowdworks.jp/public/jobs/13656694
+   報酬: 100,000円
+   証拠の強さ: 強い代替証明
+   応募理由: ★★★★★ 採用理由の証拠が強い（強い代替証明）
+★★★★★ 画像制作ページを営業資料にできる
+★★★★★ 高単価案件
+★★★★★ 長期的な営業資産になりやすい
+★★★★★ AI活用経験をアピールできる
+★★★★☆ 画像制作案件
+★★★★☆ 継続案件の可能性
+
+2. [A] 専属ドライバー★完全未経験歓迎★1日の実働3～5時間ほど★待機時間自由！副業もOK★都内中心★長距離なし★業務委託自己PR不要
    URL: https://crowdworks.jp/public/jobs/13646776
    報酬: 200,000円
    証拠の強さ: 直接証明
@@ -116,171 +93,79 @@
 ★★☆☆☆ その他
 ★☆☆☆☆ 採用理由の証拠が強い（直接証明）
 
-2. [A] 【実務未経験OK・リモート】旅行サイトの一覧に「エリア・季節」の絞り込みボタンをつける作業（AI活用歓迎）
-   URL: https://crowdworks.jp/public/jobs/13654590
-   報酬: 11,000円
-   証拠の強さ: 強い代替証明
-   応募理由: ★★★★★ 高単価案件
-★★★★☆ 長期的な営業資産になりやすい
-★★★☆☆ AI活用経験をアピールできる
-★★★☆☆ 未経験・初心者歓迎
-★★☆☆☆ その他
-★☆☆☆☆ 採用理由の証拠が強い（強い代替証明）
-
-3. [B] 在宅フルリモートで、kintone（キントーン）の運用保守・業務改善ができる方を募集します！
-   URL: https://crowdworks.jp/public/jobs/13654370
-   報酬: 1,500円
-   証拠の強さ: 直接証明
-   応募理由: ★★★★★ 採用理由の証拠が強い（直接証明）
-★★★★★ AI活用・業務改善ページを営業資料にできる
-★★★★☆ AI活用・業務改善案件
-★★★☆☆ AI活用経験をアピールできる
-
-4. [B] 【20代のリアルな働き方🌿】社会人経験を活かした記事執筆！新しいことに挑戦したい20代の方歓迎✨
-   URL: https://crowdworks.jp/public/jobs/13654377
-   報酬: 30,000円
-   証拠の強さ: 強い代替証明
-   応募理由: ★★★★★ ライティング案件
-★★★★★ 採用理由の証拠が強い（強い代替証明）
-★★★★★ ライティングページを営業資料にできる
-★★★★★ 高単価案件
-
-5. [B] 会社員からフリーランスへ🚀旅と働き方を発信するWebライター募集！【完全在宅】
-   URL: https://crowdworks.jp/public/jobs/13655212
-   報酬: 30,000円
+3. [B] 美容に関するWebメディアのライター募集
+   URL: https://crowdworks.jp/public/jobs/13658603
+   報酬: 10,000円
    証拠の強さ: 強い代替証明
    応募理由: ★★★★★ ライティング案件
 ★★★★★ 高単価案件
-★★★☆☆ 採用理由の証拠が強い（強い代替証明）
-★★★☆☆ ライティングページを営業資料にできる
 ★★☆☆☆ AI活用経験をアピールできる
+★☆☆☆☆ 採用理由の証拠が強い（強い代替証明）
+★☆☆☆☆ ライティングページを営業資料にできる
 
-## 🔥 高単価チャレンジ（全8件）
+## 🔥 高単価チャレンジ（全7件）
 
 直接実績は不足していても、強い代替証明があり、単価・継続性・長期資産性のいずれかが高い案件。
 
-1. 【未経験OK｜20代歓迎】季節限定スイーツを紹介するSNS画像制作のお仕事🍰
-   URL: https://crowdworks.jp/public/jobs/13655063
-   報酬: 10,000円
-   高単価と判断した理由: 報酬10,000円で単価が高い
+1. 🍿【映画好き歓迎】仕事終わりのおうち時間を彩るバナー制作
+   URL: https://crowdworks.jp/public/jobs/13658560
+   報酬: 30,000円
+   高単価と判断した理由: 報酬30,000円で単価が高い
    不足資産: 外部の納品済みCanva・情報設計の実績が少ない（AI画像5作品と、納品前の契約1件）
    補う行動: 案件に近いテーマのサンプルを1点自主制作し、画像制作ポートフォリオ（/design）に追加してから応募する
 
-2. 【Canvaで作成OK◎】仕事のモチベーションを高める習慣に関するSNS投稿画像のデザイン制作
-   URL: https://crowdworks.jp/public/jobs/13655041
-   報酬: 10,000円
-   高単価と判断した理由: 報酬10,000円で単価が高い
+2. 【若手会社員歓迎】冬の夜、温かい鍋料理でほっとする時間の画像作成｜Canva・AI利用可・継続あり
+   URL: https://crowdworks.jp/public/jobs/13657947
+   報酬: 5,000円
+   高単価と判断した理由: 報酬5,000円で単価が高い、継続案件のシグナルがあり、次の案件・継続契約につながる可能性がある、長期的な営業資産（実績・ポートフォリオ）として残る度合いが高い
    不足資産: 外部の納品済みCanva・情報設計の実績が少ない（AI画像5作品と、納品前の契約1件）
    補う行動: 案件に近いテーマのサンプルを1点自主制作し、画像制作ポートフォリオ（/design）に追加してから応募する
 
-3. 【15万円／企画書・素材支給】レーシングドライバーのスポンサー募集サイト・LP制作｜決済機能・広告バナー制作｜継続依頼あり
-   URL: https://crowdworks.jp/public/jobs/13647055
-   報酬: 要確認
-   高単価と判断した理由: 継続案件のシグナルがあり、次の案件・継続契約につながる可能性がある
-   不足資産: 同一ジャンル・同一クライアントでの受注実績はまだ少ない
-   補う行動: この案件に近い自主制作サンプルを1点作り、ポートフォリオに追加してから応募する
-
-4. 【未経験の方も歓迎💪】SNS投稿デザイン＆コンテンツ制作に関わるお仕事募集
-   URL: https://crowdworks.jp/public/jobs/13621707
+3. 【継続依頼あり】20代向けキャリア情報のInstagram投稿作成
+   URL: https://crowdworks.jp/public/jobs/13658536
    報酬: 30,000円
    高単価と判断した理由: 報酬30,000円で単価が高い、継続案件のシグナルがあり、次の案件・継続契約につながる可能性がある、長期的な営業資産（実績・ポートフォリオ）として残る度合いが高い
    不足資産: 外部の納品済みCanva・情報設計の実績が少ない（AI画像5作品と、納品前の契約1件）
    補う行動: 案件に近いテーマのサンプルを1点自主制作し、画像制作ポートフォリオ（/design）に追加してから応募する
 
-5. 【未経験OK】instagramストーリー用の画像デザイン
+4. 💄【未経験OK】美容好き歓迎！Instagram投稿画像の制作スタッフ募集♪
+   URL: https://crowdworks.jp/public/jobs/13658692
+   報酬: 5,000円
+   高単価と判断した理由: 報酬5,000円で単価が高い
+   不足資産: 外部の納品済みCanva・情報設計の実績が少ない（AI画像5作品と、納品前の契約1件）
+   補う行動: 案件に近いテーマのサンプルを1点自主制作し、画像制作ポートフォリオ（/design）に追加してから応募する
+
+5. 【未経験歓迎】YouTube動画のアップロードのお仕事１
+   URL: https://crowdworks.jp/public/jobs/13658554
+   報酬: 10,000円
+   高単価と判断した理由: 報酬10,000円で単価が高い
+   不足資産: 外部の納品済みCanva・情報設計の実績が少ない（AI画像5作品と、納品前の契約1件）
+   補う行動: 案件に近いテーマのサンプルを1点自主制作し、画像制作ポートフォリオ（/design）に追加してから応募する
+
+6. 【未経験OK】instagramストーリー用の画像デザイン
    URL: https://crowdworks.jp/public/jobs/13635893
    報酬: 30,000円
    高単価と判断した理由: 報酬30,000円で単価が高い
    不足資産: SNS単発画像の納品済み実績が少ない（AI画像5作品と、納品前の契約1件）
    補う行動: SNS向け単発画像のサンプルを1点自主制作し、画像制作ポートフォリオ（/design）に追加してから応募する
 
-6. 【カフェ好き歓迎☕️】一人でも気軽に入れるおしゃれカフェ｜SNSデザイン制作
-   URL: https://crowdworks.jp/public/jobs/13655075
-   報酬: 30,000円
-   高単価と判断した理由: 報酬30,000円で単価が高い
-   不足資産: SNS単発画像の納品済み実績が少ない（AI画像5作品と、納品前の契約1件）
-   補う行動: SNS向け単発画像のサンプルを1点自主制作し、画像制作ポートフォリオ（/design）に追加してから応募する
-
-7. 【DRAMIA】ショートドラマ脚本を募集！「結婚式前夜×心理サスペンス」
-   URL: https://crowdworks.jp/public/jobs/13654595
-   報酬: 150,000円
-   高単価と判断した理由: 報酬150,000円で単価が高い
-   不足資産: 創作系シナリオ（朗読・娯楽）の執筆実績・サンプルが登録されていない
-   補う行動: 応募する場合は、シナリオ（台本）のサンプルを1本自主制作し、ライティングポートフォリオ（/writing）に追加してから応募する（戦略上の優先度は低い）
-
-8. 1210_Th_Sa【トライアル募集】YouTubeサムネイル制作（4枚/PSDデータ納品あり）
-   URL: https://crowdworks.jp/public/jobs/13654511
+7. 【初心者歓迎】カフェ・スイーツ系のSNSデザイン制作
+   URL: https://crowdworks.jp/public/jobs/13658547
    報酬: 5,000円
    高単価と判断した理由: 報酬5,000円で単価が高い
    不足資産: 外部の納品済みCanva・情報設計の実績が少ない（AI画像5作品と、納品前の契約1件）
    補う行動: 案件に近いテーマのサンプルを1点自主制作し、画像制作ポートフォリオ（/design）に追加してから応募する
 
-## 🌱 通常チャレンジ（全9件）
+## 🌱 通常チャレンジ（全0件）
 
 実績獲得目的のチャレンジ候補（高単価チャレンジ基準には届かないが、応募理由は作れる案件）。
 
 ### 今回見つかった営業資産の不足（高単価・通常チャレンジ合算）
 
-- 同一ジャンル・同一クライアントでの受注実績はまだ少ない（8件）
 - 外部の納品済みCanva・情報設計の実績が少ない（AI画像5作品と、納品前の契約1件）（6件）
-- SNS単発画像の納品済み実績が少ない（AI画像5作品と、納品前の契約1件）（2件）
-- 創作系シナリオ（朗読・娯楽）の執筆実績・サンプルが登録されていない（1件）
+- SNS単発画像の納品済み実績が少ない（AI画像5作品と、納品前の契約1件）（1件）
 
-1. 【好きな時間でOK】保存したくなる投稿を一緒に作る♪カフェ系Instagramデザイナー募集!
-   URL: https://crowdworks.jp/public/jobs/13606843
-   報酬: 5,000円
-   不足資産: 外部の納品済みCanva・情報設計の実績が少ない（AI画像5作品と、納品前の契約1件）
-   補う行動: 案件に近いテーマのサンプルを1点自主制作し、画像制作ポートフォリオ（/design）に追加してから応募する
-
-2. 【20代向け｜Canva】明日の自分をちょっとラクにする夜習慣🌙Instagram投稿画像制作
-   URL: https://crowdworks.jp/public/jobs/13655051
-   報酬: 2,200円
-   不足資産: 外部の納品済みCanva・情報設計の実績が少ない（AI画像5作品と、納品前の契約1件）
-   補う行動: 案件に近いテーマのサンプルを1点自主制作し、画像制作ポートフォリオ（/design）に追加してから応募する
-
-3. 海外旅行好き必見🌎 あなたの旅の体験を記事にしてみませんか？｜1記事2,800円〜
-   URL: https://crowdworks.jp/public/jobs/13414012
-   報酬: 2,800円
-   不足資産: 同一ジャンル・同一クライアントでの受注実績はまだ少ない
-   補う行動: この案件に近い自主制作サンプルを1点作り、ポートフォリオに追加してから応募する
-
-4. 【1記事2,000円】休日に行きたいカフェランチ特集☕️｜20代向けnoteライター募集
-   URL: https://crowdworks.jp/public/jobs/13655054
-   報酬: 2,000円
-   不足資産: 同一ジャンル・同一クライアントでの受注実績はまだ少ない
-   補う行動: この案件に近い自主制作サンプルを1点作り、ポートフォリオに追加してから応募する
-
-5. 【未経験・駆け出し歓迎】文章力より「人柄」で選びます｜一緒に成長していけるライターさん募集｜時給制・完全在宅
-   URL: https://crowdworks.jp/public/jobs/13634331
-   報酬: 1,000円
-   不足資産: 同一ジャンル・同一クライアントでの受注実績はまだ少ない
-   補う行動: この案件に近い自主制作サンプルを1点作り、ポートフォリオに追加してから応募する
-
-6. 【素材支給・在宅作業】美容系のバナー画像を制作してくださる方募集！
-   URL: https://crowdworks.jp/public/jobs/13649038
-   報酬: 要確認
-   不足資産: 同一ジャンル・同一クライアントでの受注実績はまだ少ない
-   補う行動: この案件に近い自主制作サンプルを1点作り、ポートフォリオに追加してから応募する
-
-7. 【未経験OK◎】あなたの「好きなものに囲まれた暮らし」を記事にしてみませんか？🧸｜1記事3,000円〜
-   URL: https://crowdworks.jp/public/jobs/13629654
-   報酬: 3,000円
-   不足資産: 同一ジャンル・同一クライアントでの受注実績はまだ少ない
-   補う行動: この案件に近い自主制作サンプルを1点作り、ポートフォリオに追加してから応募する
-
-8. 【20代】未経験者大歓迎！ 1件3000円⭐︎ 就職・転職関連のオンライン相談の対応調査
-   URL: https://crowdworks.jp/public/jobs/13588676
-   報酬: 3000円
-   不足資産: 同一ジャンル・同一クライアントでの受注実績はまだ少ない
-   補う行動: この案件に近い自主制作サンプルを1点作り、ポートフォリオに追加してから応募する
-
-9. 【1本2000円～】年末年始の国内旅行・観光スポット紹介🗾Instagramリール動画の編集者さま募集！
-   URL: https://crowdworks.jp/public/jobs/13654580
-   報酬: 2000円
-   不足資産: 同一ジャンル・同一クライアントでの受注実績はまだ少ない
-   補う行動: この案件に近い自主制作サンプルを1点作り、ポートフォリオに追加してから応募する
-
-## ❓ 確認候補（全6件）
+## ❓ 確認候補（全5件）
 
 案件辞典・能力辞典のいずれでも応募可能／対応不可と断定できない案件。除外していません。
 
@@ -290,42 +175,38 @@
    確認候補になった理由: チャレンジ可能業務「SEO・解説記事・体験ライティング」に該当。制作実績としてAIライティング5記事（note系記事、SEO記事2本、比較記事、商品記事）、受注・実務経験としてテストライティング1件の契約・納品・検収・報酬支払い完了、使用可能ツール（ChatGPT・Claude）を活用を根拠に強い代替証明と判定。実績獲得目的の応募候補と判定。
    応募前に確認すべき条件: 報酬額（案件詳細で確認）、必須の経験：・LPライティング経験者、セールスティングが得意な方（登録済みの経験・作品で満たすか確認）、報酬条件：一覧：金額の記載なし ／ 詳細ページ：ワーカーと相談する ／ 本文の記載（初回テスト）：500円（契約条件は未確定。推測で補わず応募前に確認）
 
-2. 【札幌／継続案件】医療系ライブ配信の現場スタッフ・ディレクター募集
-   URL: https://crowdworks.jp/public/jobs/13654467
-   報酬: 10,000円
-   確認候補になった理由: 対応可能業務「飲食・店舗運営に関する企画・コンテンツ」に該当。テーマ理解として飲食業22年、店長・店舗立ち上げ・売上改善・商品開発・撮影監修の経験、制作実績として自主制作「飲食事業改善 提案資料」（8ページ）を根拠に強い代替証明と判定。応募可能と判定。
-   応募前に確認すべき条件: 業界の一致度（医療）、必須の経験：・結婚式司会・宴会進行・イベントディレクター・ホテル接客等の経験がある方（登録済みの経験・作品で満たすか確認）
+2. 【未経験・駆け出し歓迎】文章力より「人柄」で選びます｜一緒に成長していけるライターさん募集｜時給制・完全在宅
+   URL: https://crowdworks.jp/public/jobs/13634331
+   報酬: 1,000円
+   確認候補になった理由: チャレンジ可能業務「SEO・解説記事・体験ライティング」に該当。制作実績としてAIライティング5記事（note系記事、SEO記事2本、比較記事、商品記事）、受注・実務経験としてテストライティング1件の契約・納品・検収・報酬支払い完了、使用可能ツール（ChatGPT・Claude）を活用を根拠に強い代替証明と判定。実績獲得目的の応募候補と判定。
+   応募前に確認すべき条件: 特殊な応募方式：「時間単価：11円」→「新しい条件を提示」 / →✅固定報酬で11円✅と入力してご応募ください。
 
-3. ｜20代歓迎｜思わずニヤける！もし好きなことだけして暮らせるなら？について書くライター募集｜継続あり｜
-   URL: https://crowdworks.jp/public/jobs/13655034
+3. 【20〜30代の会社員歓迎・未経験OK】リアルな働き方に関するWeb記事ライター募集！✍️
+   URL: https://crowdworks.jp/public/jobs/13653810
    報酬: 10,000円
    確認候補になった理由: チャレンジ可能業務「SEO・解説記事・体験ライティング」に該当。制作実績としてAIライティング5記事（note系記事、SEO記事2本、比較記事、商品記事）、受注・実務経験としてテストライティング1件の契約・納品・検収・報酬支払い完了、使用可能ツール（ChatGPT・Claude）を活用を根拠に強い代替証明と判定。実績獲得目的の応募候補と判定。
-   応募前に確認すべき条件: 年齢条件：✓ 20代の方（本人が該当するか確認）
+   応募前に確認すべき条件: 年齢条件：・20代〜30代の方（本人が該当するか確認）
 
-4. 【経験値が無くても対応可能◎】「食べることが好き」をテーマにしたnote記事ライター募集！
-   URL: https://crowdworks.jp/public/jobs/13640790
-   報酬: 10,000円
-   確認候補になった理由: チャレンジ可能業務「SEO・解説記事・体験ライティング」に該当。制作実績としてAIライティング5記事（note系記事、SEO記事2本、比較記事、商品記事）、受注・実務経験としてテストライティング1件の契約・納品・検収・報酬支払い完了、使用可能ツール（ChatGPT・Claude）を活用を根拠に強い代替証明と判定。実績獲得目的の応募候補と判定。
-   応募前に確認すべき条件: 年齢条件：※掲載先の関係で、20代の方限定でお願いします！（本人が該当するか確認）
-
-5. 【継続依頼有】セミナー集客FAXDMライター募集（単価UPあり）
+4. 【継続依頼有】セミナー集客FAXDMライター募集（単価UPあり）
    URL: https://crowdworks.jp/public/jobs/13005022
    報酬: 要確認
    確認候補になった理由: チャレンジ可能業務「SEO・解説記事・体験ライティング」に該当。制作実績としてAIライティング5記事（note系記事、SEO記事2本、比較記事、商品記事）、受注・実務経験としてテストライティング1件の契約・納品・検収・報酬支払い完了、使用可能ツール（ChatGPT・Claude）を活用を根拠に強い代替証明と判定。実績獲得目的の応募候補と判定。
    応募前に確認すべき条件: 報酬額（案件詳細で確認）、必須の経験：■ライティング経験者（LPまたはFAXDM）（登録済みの経験・作品で満たすか確認）、報酬条件：一覧：金額の記載なし ／ 詳細ページ：ワーカーと相談する ／ 本文の記載（初回テスト）：300円（契約条件は未確定。推測で補わず応募前に確認）
 
-6. 旅・おでかけ系Instagramの投稿制作スタッフ募集♩マニュアル完備◎長期パートナー
-   URL: https://crowdworks.jp/public/jobs/13655307
-   報酬: 30,000円
-   確認候補になった理由: 案件辞典の主要カテゴリーには一致しないが、案件文に転用可能な能力（相手目線）に関連する語（投稿制作）が含まれており、対応可能とも対応不可とも断定できないため確認候補と判定
-   応募前に確認すべき条件: 転用可能な能力（相手目線）との関連語は見つかったが、案件の中心業務・必須条件が案件文だけでは確定できない、案件全文が未確認（詳細取得の上限）
+5. 【コスメ好き×デザイン💄】シーン別コスメ選び・垢抜けメイク特集の投稿デザイン募集！
+   URL: https://crowdworks.jp/public/jobs/13602643
+   報酬: 5,000円
+   確認候補になった理由: チャレンジ可能業務「SNS用画像の単発制作」に該当。制作実績としてAI画像5作品、受注・実務経験としてAI画像作成サポート案件の契約成立（2026-07-26時点、納品前）、使用可能ツール（Canva）を活用を根拠に強い代替証明と判定。実績獲得目的の応募候補と判定。
+   応募前に確認すべき条件: 年齢条件：・20代〜30代の方（ターゲットに合わせるため）（本人が該当するか確認）
 
 ## ⏸ 保留（全0件）
 
-## 🚫 除外（全314件）
+## 🚫 除外（全235件）
 
 ### 募集終了（128件）
 
+- 【スマホOKの簡単編集】テンプレありで安心♪15〜30秒の冬のおでかけリール編集
+  URL: https://crowdworks.jp/public/jobs/13639592
 - 新規事業のサービス説明資料作成を依頼したい
   URL: https://crowdworks.jp/public/jobs/13650333
 - 不動産売買のための現地調査（岐阜市）
@@ -334,6 +215,8 @@
   URL: https://crowdworks.jp/public/jobs/13629664
 - 【1枚1,500円~】スライド資料を作成できるデザイナー大募集【継続あり】
   URL: https://crowdworks.jp/public/jobs/13629374
+- ★訪問看護指定の書類作成
+  URL: https://crowdworks.jp/public/jobs/13137815
 - 【行政・官公庁経験者限定／報酬22万円】行政手続きに関する手引書の構成・編集・制作業務
   URL: https://crowdworks.jp/public/jobs/13625854
 - 【A4・約40ページ】マニュアル冊子のデザインブラッシュアップ・イラスト制作のご依頼
@@ -372,12 +255,12 @@
   URL: https://crowdworks.jp/public/jobs/13533698
 - 【1講座20,000円】薬剤師国試対策講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
   URL: https://crowdworks.jp/public/jobs/13533709
-- 【1講座20,000円】看護師国試対策講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
-  URL: https://crowdworks.jp/public/jobs/13533712
 - 【1講座20,000円】恋愛講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
   URL: https://crowdworks.jp/public/jobs/13533665
 - 【1講座20,000円】夫婦関係講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
   URL: https://crowdworks.jp/public/jobs/13533703
+- 【1講座20,000円】看護師国試対策講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
+  URL: https://crowdworks.jp/public/jobs/13533712
 - 【在宅・出来高】Claudeで営業提案書を作るお仕事｜1本400円・すぐ始められる方歓迎
   URL: https://crowdworks.jp/public/jobs/13609558
 - 【在宅／時給1,800円・週4〜5日の継続】Claudeが好きで日常的に使っている方へ｜海外進出支援会社の代表アシスタント
@@ -396,12 +279,12 @@
   URL: https://crowdworks.jp/public/jobs/13605941
 - 【1講座20,000円】体質改善講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
   URL: https://crowdworks.jp/public/jobs/13533648
-- 【1講座20,000円】英語講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
-  URL: https://crowdworks.jp/public/jobs/13533660
 - Claudeを活用した動画編集チェック（テロップチェック）など業務支援の構築相談をしたい
   URL: https://crowdworks.jp/public/jobs/13651563
 - 【Claudeユーザー募集】Claudeの操作画面キャプチャと画面説明文の作成
   URL: https://crowdworks.jp/public/jobs/13644623
+- AIを活用したレトロアニメ風動画の制作を教えていただける方募集｜オンライン個別指導・継続依頼あり
+  URL: https://crowdworks.jp/public/jobs/13642141
 - 主婦・副業歓迎／リスト台本完備】自宅の隙間時間でOK！簡単ご案内テレアポ40件（固定報酬1万円
   URL: https://crowdworks.jp/public/jobs/13632277
 - AI動画生成・ショート動画制作の個別指導をしていただける方を募集します
@@ -486,8 +369,8 @@
   URL: https://crowdworks.jp/public/jobs/13544618
 - 【未経験歓迎‼】AIを活用した画像生成スタッフ募集｜1枚1,000円～継続依頼
   URL: https://crowdworks.jp/public/jobs/13543071
-- AI動画の制作をお願いします
-  URL: https://crowdworks.jp/public/jobs/13539098
+- ダイエットさぷりの記事LPの作成依頼
+  URL: https://crowdworks.jp/public/jobs/13657271
 - 【特徴メモを見て書くだけ】初心者の方も歓迎！日用品の紹介文づくり（100字／継続あり）
   URL: https://crowdworks.jp/public/jobs/13638610
 - 【在宅／継続】AI初稿を仕上げるセールスライター募集｜成果で昇給
@@ -518,10 +401,10 @@
   URL: https://crowdworks.jp/public/jobs/13538501
 - 【完全在宅・未経験歓迎】セールスライター｜LP・メール原稿の作成｜AI活用OK・長期継続
   URL: https://crowdworks.jp/public/jobs/13517195
-- 【時給2,500円】ペット商材のLPライター募集／フルリモート
-  URL: https://crowdworks.jp/public/jobs/13499872
 - 【時給2,500円】広告用記事LP＆記事CR制作者募集／継続／ペット商材
   URL: https://crowdworks.jp/public/jobs/13499884
+- 【時給2,500円】ペット商材のLPライター募集／フルリモート
+  URL: https://crowdworks.jp/public/jobs/13499872
 - 【手紙代筆業務】★在宅★営業用手書きDMの代筆業務
   URL: https://crowdworks.jp/public/jobs/13452279
 - 【学歴・職歴不問】“売れる文章”が書けるようになるセールスライター｜週4日～3時間～OK｜パパ・ママ活躍中｜未経験からスキルUP
@@ -578,420 +461,253 @@
   URL: https://crowdworks.jp/public/jobs/13357427
 - 【未経験OK】“売れる文章”が書けるようになるセールスライター｜実績作り歓迎｜AI学びながらキャリアアップ｜週4日～3時間～OK
   URL: https://crowdworks.jp/public/jobs/13349772
-- ペットフード記事LP（広告記事）のブラッシュアップ・ストーリーライティング
-  URL: https://crowdworks.jp/public/jobs/13348824
-- 金融系記事LP原稿の文章チェック・ブラッシュアップ（セールスコピー経験者向け）
-  URL: https://crowdworks.jp/public/jobs/13346837
 
-### 単価が低すぎる（37件）
+### 単価が低すぎる（38件）
 
-- 【意識調査】移動時間をどのように過ごしていますか？
-  URL: https://crowdworks.jp/public/jobs/13655312
-- ダイエット記事のWebライター募集🥗✨【完全在宅・20代×初心者歓迎】
-  URL: https://crowdworks.jp/public/jobs/13655219
-- 看護・介護・医療事務の経験、文章で活かしませんか｜健康記事1本〜
-  URL: https://crowdworks.jp/public/jobs/13635065
-- ◎【AIに関する10問アンケート】1件1円　実績作り歓迎◎🌟k(_o_)k
-  URL: https://crowdworks.jp/public/jobs/13655203
-- ライティング教材へのフィードバック業務
-  URL: https://crowdworks.jp/public/jobs/13655191
-- 【20代会社員向け】日々の仕事の悩みを語る♪ 働き方メディアの記事執筆メンバー募集
-  URL: https://crowdworks.jp/public/jobs/13655185
-- 【20代会社員向け】仕事終わりの運動やスポーツ観戦の魅力を発信！note記事のWebライター募集
-  URL: https://crowdworks.jp/public/jobs/13655181
-- 【未経験・初心者大歓迎🔰】スマホで1分！普段のお掃除に関する意識調査アンケート
-  URL: https://crowdworks.jp/public/jobs/13655169
-- ✨【固定費に関する10問アンケート】1件1円　実績作り歓迎✨a(^^)k
-  URL: https://crowdworks.jp/public/jobs/13655166
-- 🌟【物価上昇に関する10問アンケート】　１件１円　実績作り歓迎🌟(kok)/
-  URL: https://crowdworks.jp/public/jobs/13655161
-- (1名1回答のみ)【20歳から45歳までの男女】指定地域の募集のみ　エンジニアの方向け転職アンケート
-  URL: https://crowdworks.jp/public/jobs/13655100
-- 【文字単価1.6円】仕事も、好きなことも、諦めたくない私たちへ🌷 これからの働き方を綴るライター募集
-  URL: https://crowdworks.jp/public/jobs/13655088
-- キャリア・働き方メディアのSNS台本作成｜平日夜・土日対応｜継続あり
-  URL: https://crowdworks.jp/public/jobs/13655083
-- 【副業・未経験OK】冬のカフェ巡りをテーマにした記事執筆のお仕事
-  URL: https://crowdworks.jp/public/jobs/13655066
-- 【視聴は各1回のみ！楽しく漫才視聴！】漫才動画を2本見て、簡単なアンケートにご回答ください！04
-  URL: https://crowdworks.jp/public/jobs/13655048
-- 【30分・500円】SNS発信・Vlog・企業PR案件などに関するインタビュー
-  URL: https://crowdworks.jp/public/jobs/13655035
-- 【AIツール使用OK・経験不問】日常生活や働き方に関する文章作成のお仕事！
-  URL: https://crowdworks.jp/public/jobs/13649034
-- 【実績作りに◎】忙しい毎日でも続いた、ゆるい運動の取り入れ方をあなたの言葉で届けませんか?
-  URL: https://crowdworks.jp/public/jobs/13655319
+- 無料版でOK【AIツール使用OK・経験不問】日常生活や働き方に関する文章作成のお仕事！
+  URL: https://crowdworks.jp/public/jobs/13651422
+- 【15分回答】ネットカフェのアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658594
+- 【15分回答】カフェのアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658593
+- 【15分回答】カラオケボックスのアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658592
+- 【15分回答】ラーメン屋のアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658591
+- 【15分回答】塾講師のアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658587
+- 【15分回答】美容室のアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658586
+- 【15分回答】うどん屋・そば屋のアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658585
+- 【15分回答】保育園のアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658584
 - 【初心者歓迎・在宅】Webライター募集｜まずは500文字のテスト記事から
   URL: https://crowdworks.jp/public/jobs/13633119
-- 【オンライン副業】SEO記事ライター募集 ｜ AI使用あり・継続依頼あり
-  URL: https://crowdworks.jp/public/jobs/13635964
-- 【在宅・SNS経験者歓迎】InstagramやThreads記事・コンテンツ作成サポート
-  URL: https://crowdworks.jp/public/jobs/13649855
 - 「提案しても返事がこない」体験談記事執筆｜今まさに悩み中の方もOK
   URL: https://crowdworks.jp/public/jobs/13635441
-- 【Android・5分】スマホゲームを遊んで、改善点を教えてください
-  URL: https://crowdworks.jp/public/jobs/13654484
-- 【報酬500円】ご自宅の建物の満足度について教えてください
-  URL: https://crowdworks.jp/public/jobs/13654346
-- ★【ラクラク回答♡】「15人分キャンセル！？」クリスマス当日に、大人数用のオードブルが大量キャンセルされた話を大募集！
-  URL: https://crowdworks.jp/public/jobs/13654374
-- ★【ラクラク回答】★夫「俺を立てられないダメ妻でさぁ～（笑）」同僚の前で妻を罵倒！？⇒「あー…お前」夫が凍りついたエピソード
-  URL: https://crowdworks.jp/public/jobs/13653490
-- 【未経験OK】Webライティングに挑戦したい方募集｜在宅・継続案件あり
-  URL: https://crowdworks.jp/public/jobs/13638362
+- 【15分回答】特別養護老人ホームのアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658583
+- 【15分回答】ガソリンスタンドのアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658581
+- 【15分回答】ファミレスのアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658579
+- 【15分回答】居酒屋のアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658578
+- 【15分回答】ファストフードのアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658576
+- 【15分回答】スーパーのアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658575
+- 【15分回答】コンビニのアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658573
+- 【15分回答】アパレルのアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658571
+- 【15分回答】デイサービスのアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658569
+- 【15分回答】焼肉屋のアルバイト経験者への簡単なアンケートです。地域別の簡単な内容。(rank)
+  URL: https://crowdworks.jp/public/jobs/13658568
+- 【🩵20代会社員歓迎⛄️】読書好き必見💡おすすめの本や読書習慣を紹介するWebライター募集📚👨🏻‍🏫
+  URL: https://crowdworks.jp/public/jobs/13658562
+- 【1文字2.1円～】伊東市へ移住したくなる記事作成のお仕事！マニュアル完備♪c042
+  URL: https://crowdworks.jp/public/jobs/13658546
+- 【動画1本500円】グアム旅行で撮影した動画・写真を募集！スマホ撮影OK
+  URL: https://crowdworks.jp/public/jobs/13658542
+- 【動画1本700円】アゼルバイジャン旅行で撮影した動画・写真を募集！スマホ撮影OK
+  URL: https://crowdworks.jp/public/jobs/13658541
+- 【在宅OK】ChatGPTを活用した趣味に関する記事のライター募集！
+  URL: https://crowdworks.jp/public/jobs/13658537
+- 二次募集【未経験OK】AIライティングに挑戦したい方募集｜在宅・継続案件あり
+  URL: https://crowdworks.jp/public/jobs/13654431
+- 【AIツール使用可｜未経験OK】ライター募集｜継続あり・完全在宅
+  URL: https://crowdworks.jp/public/jobs/13648847
+- 【オンライン副業】SEO記事ライター募集 ｜ AI使用あり・継続依頼あり
+  URL: https://crowdworks.jp/public/jobs/13635964
+- 動画の文字起こしから始めるサポート業務スタッフ募集中！
+  URL: https://crowdworks.jp/public/jobs/13655194
 - 【未経験ライター様も普段SNSに触れていればOK】SNS投稿文作成の依頼です！
   URL: https://crowdworks.jp/public/jobs/13635877
-- 【1問だけ】物価高、正直どう感じていますか？
-  URL: https://crowdworks.jp/public/jobs/13654424
-- YouTubeショート動画の台本作成者募集！【長期継続依頼・フリーランス、主婦の方募集！】
-  URL: https://crowdworks.jp/public/jobs/13655334
-- 【スマホで商品情報入力♪】決められた項目に整理するお仕事
-  URL: https://crowdworks.jp/public/jobs/13654318
-- 【在宅・PC/スマホ可】企業への電話＋記録作業（1件120円・スクリプトあり・未経験可）
-  URL: https://crowdworks.jp/public/jobs/13651919
-- 12月17日（木）【超楽勝・簡単！！】チャットSNSアプリ「RoooM」を30分使ってアンケートに答えるモニター募集！
-  URL: https://crowdworks.jp/public/jobs/13654477
-- 動画の「次も見たくなる流れ」を考える！在宅の台本ライター募集☆
-  URL: https://crowdworks.jp/public/jobs/13654395
-- 【マニュアル完備/コピペの簡単作業】noteで競艇予想を投稿するお仕事
-  URL: https://crowdworks.jp/public/jobs/13654638
-- 12月15日（火）【超楽勝・簡単！！】チャットSNSアプリ「RoooM」を30分使ってアンケートに答えるモニター募集！
-  URL: https://crowdworks.jp/public/jobs/13654472
+- 【未経験OK】Webライティングに挑戦したい方募集｜在宅・継続案件あり
+  URL: https://crowdworks.jp/public/jobs/13638362
+- 【AIツール使用OK・経験不問】日常生活や働き方に関する文章作成のお仕事！
+  URL: https://crowdworks.jp/public/jobs/13649034
+- 【在宅・SNS経験者歓迎】InstagramやThreads記事・コンテンツ作成サポート
+  URL: https://crowdworks.jp/public/jobs/13649855
+- 看護・介護・医療事務の経験、文章で活かしませんか｜健康記事1本〜
+  URL: https://crowdworks.jp/public/jobs/13635065
+- 【女性限定】ライティング初心者・スキルアップしたい方必見！一緒に成長できるプロジェクトです！
+  URL: https://crowdworks.jp/public/jobs/13658677
 - 【会社員で働いている方おすすめ】シンプルで伝わりやすいスライド資料のデザイン制作
   URL: https://crowdworks.jp/public/jobs/13647584
+- 【筆耕】★在宅★営業用手書きDMの筆耕業務
+  URL: https://crowdworks.jp/public/jobs/13656574
 
-### 条件不一致（15件）
+### 条件不一致（1件）
 
-- 【在宅スキマ時間にカンタンなPC作業】美容サロン広告のオンライン秘書案件
-  URL: https://crowdworks.jp/public/jobs/13655108
 - 【完全在宅】セールス学習塾の営業代行スタッフ募集｜Zoom商談・営業経験者歓迎
   URL: https://crowdworks.jp/public/jobs/13636061
-- 【1回30分5,000円】薬剤師国試対策講師募集(週2〜・在宅・シフト自由/指導経験者限定)
-  URL: https://crowdworks.jp/public/jobs/13626392
-- 【フルリモート・高待遇】オンライン英語講師を大募集【経験者限定】【掛け持ちOK】
-  URL: https://crowdworks.jp/public/jobs/13511631
-- 【1回30分5,000円】婚活アドバイザー募集(週2〜・在宅・シフト自由/指導経験者限定)
-  URL: https://crowdworks.jp/public/jobs/13626407
-- 【MAX時給6,000円/リモートOK/キャリア相談経験者限定募集！】
-  URL: https://crowdworks.jp/public/jobs/13654249
-- 【副業で月10万円以上を目指せる／完全在宅】美容業界の営業代行募集！稼ぎたい方・将来独立したい方大歓迎！年齢性別不問◎
-  URL: https://crowdworks.jp/public/jobs/13654520
-- 【フルリモート可】管理部門スタッフ募集（人事労務・経理総務・法務）｜いずれか1領域の実務経験3年以上で応募可
-  URL: https://crowdworks.jp/public/jobs/13654447
-- 【名古屋錦、大阪】TikTokショート動画の女性出演者募集｜顔出しなし｜20代〜30代前半歓迎｜1日撮影
-  URL: https://crowdworks.jp/public/jobs/13654440
-- 【継続・在宅】AIツールを使える方歓迎！事務サポート・リサーチのオンライン秘書募集
-  URL: https://crowdworks.jp/public/jobs/13654684
-- 【完全在宅】【フルリモート】世論調査のコールスタッフを募集します！
-  URL: https://crowdworks.jp/public/jobs/13654673
-- 【学生歓迎】オンライン面談での営業代行募集
-  URL: https://crowdworks.jp/public/jobs/13654542
-- 【継続あり・在宅📚】オンライン講師・習い事教室の生徒管理を支えるオンライン秘書募集
-  URL: https://crowdworks.jp/public/jobs/13654574
-- 【女性限定】【30分約1万2000円〜】女性経営者チャンネルの編集者 募集【動画編集・ YouTube】【継続依頼】
-  URL: https://crowdworks.jp/public/jobs/13654489
-- 【女性限定・1時間で5,000円】自宅の台所で、スマホに短いセリフを話すだけ｜30〜40代（顔が映ります）
-  URL: https://crowdworks.jp/public/jobs/13654502
 
-### SNS運用代行（22件）
+### 条件不一致（属性）（1件）
 
-- 【未経験可】企業チャンネルの"YouTubeディレクター"を大募集！【20代活躍中・複数案件の継続依頼可能】｜SNS運用経験歓迎
-  URL: https://crowdworks.jp/public/jobs/13642632
-- 【今すぐスタート】SNS運用サポート募集
-  URL: https://crowdworks.jp/public/jobs/13655228
-- 旅行事業Instagramのフィード投稿画像作成・運用をお願いします✨
-  URL: https://crowdworks.jp/public/jobs/13655119
-- 【継続案件】Instagramストーリーズの制作・投稿をお任せできる方募集！
-  URL: https://crowdworks.jp/public/jobs/13655042
+- 羊の数を数える　女性ナレーション
+  URL: https://crowdworks.jp/public/jobs/13658557
+
+### SNS運用代行（11件）
+
 - 【完全在宅／長期パートナー】SNS運用代行をサポートしていただける方へ！
   URL: https://crowdworks.jp/public/jobs/13641073
-- 【法人向けSNS運用】経営者発信動画の編集アシスタント募集｜ディレクター指示あり｜未経験可・マニュアル完備
-  URL: https://crowdworks.jp/public/jobs/13628658
-- 【できる範囲からお任せします！✨】Instagramアカウント運用におけるデータ収集のご依頼！
-  URL: https://crowdworks.jp/public/jobs/13633994
+- 【20代向け】自由な働き方に憧れる方歓迎！フリーランスの1日Vlogを仕上げるショート動画編集💻
+  URL: https://crowdworks.jp/public/jobs/13658661
 - 【 Instagram運用 】シナリオや構成から制作全般おまかせします🎵
   URL: https://crowdworks.jp/public/jobs/13640995
+- 【45分1,500円！】家事や収納、暮らしに関するインタビュー【30代〜40代前半・働くママ限定】
+  URL: https://crowdworks.jp/public/jobs/13658556
+- 【Instagram/Threads】SNSを用いた集客のお手伝いをしていただける方へ！
+  URL: https://crowdworks.jp/public/jobs/13652167
+- 【できる範囲からお任せします！✨】Instagramアカウント運用におけるデータ収集のご依頼！
+  URL: https://crowdworks.jp/public/jobs/13633994
+- 【初心者ワーカーもOK】ショート動画制作 / SNS投稿サポートのご依頼です！
+  URL: https://crowdworks.jp/public/jobs/13632994
+- 【高単価】Instagram集客における画像・動画の制作/編集パートナー募集
+  URL: https://crowdworks.jp/public/jobs/13652397
+- 【未経験可】企業チャンネルの"YouTubeディレクター"を大募集！【20代活躍中・複数案件の継続依頼可能】｜SNS運用経験歓迎
+  URL: https://crowdworks.jp/public/jobs/13642632
 - 【未経験歓迎🔰】【フルリモート】SNS運用始めたい方のスタートでも◎ 継続案件
   URL: https://crowdworks.jp/public/jobs/13630741
 - 【未経験歓迎！！スマホで始める在宅ワーク】SNS運用メンバー募集！
   URL: https://crowdworks.jp/public/jobs/13649595
-- 【素材提供あり】御朱印集めにも写真映えにもおすすめの初詣神社を紹介するショート動画の作成案件⛩️「初めてでもOK！」
-  URL: https://crowdworks.jp/public/jobs/13655323
-- 【Instagram/Threads】SNSを用いた集客のお手伝いをしていただける方へ！
-  URL: https://crowdworks.jp/public/jobs/13652167
-- 【法人向けSNS運用】経営者発信動画の編集アシスタント募集｜ディレクター指示あり｜未経験可・マニュアル完備
-  URL: https://crowdworks.jp/public/jobs/13628659
-- 【在宅・時間自由】SNS投稿／ショート動画の作成｜未経験から長期で稼げる継続案件 その他SNS集客・運用の仕事の依頼
-  URL: https://crowdworks.jp/public/jobs/13629991
-- 【初心者ワーカーもOK】ショート動画制作 / SNS投稿サポートのご依頼です！
-  URL: https://crowdworks.jp/public/jobs/13632994
-- 【募集】SNSチームの内製化支援ディレクター
-  URL: https://crowdworks.jp/public/jobs/13654274
-- 【募集】Instagram運用ディレクター｜商業施設・宿泊施設の2アカウント＋Meta広告運用
-  URL: https://crowdworks.jp/public/jobs/13654263
-- 【募集】Instagram運用ディレクター｜宿泊施設アカウント担当
-  URL: https://crowdworks.jp/public/jobs/13654257
-- 【大学生歓迎】SNSメディアの立ち上げ・運用をお任せする「事業責任者候補」募集（報酬別途相談）
-  URL: https://crowdworks.jp/public/jobs/13654473
-- 【AI使用歓迎・SNS運用初心者歓迎】
-  URL: https://crowdworks.jp/public/jobs/13654321
-- 【初心者歓迎/未経験OK】難易度★☆☆ショート動画の制作・SNS運用/マニュアルあり！
-  URL: https://crowdworks.jp/public/jobs/13654653
-- 【口コミ募集】SNS運用スクール受講経験者アンケート｜在宅・簡単回答
-  URL: https://crowdworks.jp/public/jobs/13654562
 
-### 対応不可（Knowledge判定）（101件）
+### 対応不可（Knowledge判定）（45件）
 
-- 【完全在宅・未経験歓迎】Instagram・TikTokを活用したSNS投稿スタッフ募集♪
-  URL: https://crowdworks.jp/public/jobs/13646799
-- 【主婦さん・初心者ユーザー大歓迎！ 】無料スマホゲームを《1日３つプレイ》するだけ♫ ［実績になる][マニュアル付き]
-  URL: https://crowdworks.jp/public/jobs/13650397
-- 【高時給!!】美容広告のモデル募集中/Before Afterの動画素材の撮影協力📸🎀
-  URL: https://crowdworks.jp/public/jobs/13655305
-- 【未経験OK】冬の今しか楽しめない！一度は見てみたい絶景や期間限定の体験を紹介したい方へ ❄️｜動画編集｜20代向け
-  URL: https://crowdworks.jp/public/jobs/13655302
-- 【フルリモート】オンラインサービスのインサイドセールス・商談業務委託
-  URL: https://crowdworks.jp/public/jobs/13633288
-- ＼甘いご褒美で、毎日をちょっと幸せに🍰✨／Instagramリール動画編集メンバー募集
-  URL: https://crowdworks.jp/public/jobs/13655201
-- 【単発／PCで約60分】ChatGPTで美容記事1本を作成＋操作アンケート
-  URL: https://crowdworks.jp/public/jobs/13655209
-- 商品ラベル印刷会社の料金・注文方法の調査（5社）
-  URL: https://crowdworks.jp/public/jobs/13655206
-- 【インタビュー】転職を考え始めたきっかけや理由を聞かせてください
-  URL: https://crowdworks.jp/public/jobs/13655205
-- 【初案件可】簡単なショート動画編集に携わっていただける編集者を募集！
-  URL: https://crowdworks.jp/public/jobs/13632571
-- 【20分1,500円】整骨院・整体院・鍼灸院に以前通っていた方へのオンラインインタビュー（やめた理由は問いません）
-  URL: https://crowdworks.jp/public/jobs/13645749
-- 【今年1年自分について悩んだ方へ✨】基礎編集作業のみ！｜自分らしさをテーマにしたショート動画編集のお仕事😊｜サポート体制◎
-  URL: https://crowdworks.jp/public/jobs/13653016
-- 【在宅・経験を活かせる】長めの録画のカット編集が出来るパートナー募集
-  URL: https://crowdworks.jp/public/jobs/13655124
-- 【ショート動画編集】国内・海外｜“泊まることが目的”のホテル旅
-  URL: https://crowdworks.jp/public/jobs/13655117
-- ワンクリックの簡単作業！画像の確認作業約3000枚分【主婦、女性の方大歓迎】
-  URL: https://crowdworks.jp/public/jobs/13655090
-- ヘルスケアメディアのショート動画編集｜夜・休日中心で継続OK
-  URL: https://crowdworks.jp/public/jobs/13655086
-- 寿司屋のロゴ作成。店名は「SUSHIENCE」
-  URL: https://crowdworks.jp/public/jobs/13655084
-- 【急募 6,000円/本】YouTube用動画の字幕テロップ付け(フォーマットに沿った文字起こし)をお願いします
-  URL: https://crowdworks.jp/public/jobs/13655072
-- 【急募】カメラマン募集｜ショート動画撮影（機材持ち込み）【関東】
-  URL: https://crowdworks.jp/public/jobs/13655056
-- 【初心者OK】ショート動画編集者募集！Premiere Pro限定
-  URL: https://crowdworks.jp/public/jobs/13655047
-- 「 神社巡り 」紹介投稿のお手伝いをお願いします♪
-  URL: https://crowdworks.jp/public/jobs/13655037
-- 【1時間で6,000円！】戸建てにお住まいの方｜無料診断アンケート募集【未経験歓迎！】
-  URL: https://crowdworks.jp/public/jobs/13628091
-- 【未経験OK】動画編集で稼ぎたい方にピッタリのスタート案件！
-  URL: https://crowdworks.jp/public/jobs/13640749
-- 【20分1,500円】整骨院・整体院・鍼灸院に通っている方へのオンラインインタビュー（通っている期間は問いません）
-  URL: https://crowdworks.jp/public/jobs/13645748
-- 【帰国子女・海外長期滞在経験者歓迎】ネイティブに近い英語発音ができる日本語母語話者募集／AI学習用音声収録
-  URL: https://crowdworks.jp/public/jobs/13648108
-- 【完全在宅】平日週5日（11:00~17:00コアタイム）　法人向けカスタマーサクセスのお仕事
-  URL: https://crowdworks.jp/public/jobs/13654176
-- 【完全在宅×高時給】完全リモートで動画編集作業！時給2,000円以上の実績あり★長期継続案件★
-  URL: https://crowdworks.jp/public/jobs/13646726
-- 幼児のおもちゃ理解の調査（2026年度に年中〜年長に相当するお子様と保護者対象）【追加募集】
-  URL: https://crowdworks.jp/public/jobs/13609861
-- SES業界経験者歓迎｜人材コーディネーター募集
-  URL: https://crowdworks.jp/public/jobs/13641635
-- ショート動画のカット・テロップ入れの編集者の募集！継続案件
-  URL: https://crowdworks.jp/public/jobs/13631818
-- 【未経験OK】静止画のデザイン加工
-  URL: https://crowdworks.jp/public/jobs/13623723
-- 【これから動画編集で食べていきたいと考えている方！】ゲーム好き！初心者ok！VtuberのYouTube編集 学生・主婦 大歓迎
-  URL: https://crowdworks.jp/public/jobs/13634132
-- 【完全在宅】オンラインスクールの相談・案内スタッフ募集｜Zoom対応
-  URL: https://crowdworks.jp/public/jobs/13628745
 - 【画像デザイン/画像加工】ECサイト掲載用の画像デザイン業務
   URL: https://crowdworks.jp/public/jobs/13649354
-- 【20代歓迎・未経験OK】「可愛すぎて集めたい！」カプセルトイ紹介ショート動画編集🎀ガチャ好き歓迎✨
-  URL: https://crowdworks.jp/public/jobs/13655038
+- 【ルームウェア好き×デザイン🛋️】ギフトにもおすすめのセット特集など、"好き"をスキルに変えませんか?
+  URL: https://crowdworks.jp/public/jobs/13658657
+- 【男性1名・税込5,500円】卒業研究用の表情動画撮影（在宅・約20秒×4本・編集不要）※応募時に表情動画必須
+  URL: https://crowdworks.jp/public/jobs/13658636
+- 化粧品メーカーのTiktokShop運用・ショート動画ディレクション
+  URL: https://crowdworks.jp/public/jobs/13658604
+- 【長期継続希望】YouTube動画の声優さんを大募集！
+  URL: https://crowdworks.jp/public/jobs/13658599
+- 【継続希望】YouTubeでホラー系漫画の女性声優さんを大募集！
+  URL: https://crowdworks.jp/public/jobs/13658597
+- 【継続依頼】モーショングラフィックスが得意な動画編集者募集｜Claude Codeを活用した動画編集
+  URL: https://crowdworks.jp/public/jobs/13658595
+- ワンクリックの簡単作業！画像の確認作業約3000枚分【主婦、女性の方大歓迎】
+  URL: https://crowdworks.jp/public/jobs/13658565
+- 【AE編集者募集】パチンコ店舗のYouTube広告動画｜継続案件・月数十本〜
+  URL: https://crowdworks.jp/public/jobs/13658564
+- 【未経験OK】ご飯・料理系インスタ画像｜まずは1枚のテスト案件から
+  URL: https://crowdworks.jp/public/jobs/13658555
+- 【在宅作業】リスト作成のお仕事
+  URL: https://crowdworks.jp/public/jobs/13658551
+- ショート動画の作成
+  URL: https://crowdworks.jp/public/jobs/13658545
+- 固定報酬ショート動画作成のご依頼。月納品本数無制限！（継続確定）
+  URL: https://crowdworks.jp/public/jobs/13658543
+- 【作品の魅力を伝える！】映画・ドラマ系ショート動画の編集者募集！
+  URL: https://crowdworks.jp/public/jobs/13658539
+- 【TikTok好きな方へ🧸🩷】お気に入りのアカウントについての簡単なアンケート｜全10問程度
+  URL: https://crowdworks.jp/public/jobs/13658538
+- 【交通誘導警備の管制・管理職経験者募集】隊員配置と新人定着の仕組みづくり｜副業・業務委託
+  URL: https://crowdworks.jp/public/jobs/13658531
+- 【未経験OK】静止画のデザイン加工
+  URL: https://crowdworks.jp/public/jobs/13623723
+- ショート動画のカット・テロップ入れの編集者の募集！継続案件
+  URL: https://crowdworks.jp/public/jobs/13631818
+- 運転手を募集中！未経験者のみ応募可能★車の運転ができればOK★
+  URL: https://crowdworks.jp/public/jobs/13656115
+- 【完全在宅・未経験歓迎】Instagram・TikTokを活用したSNS投稿スタッフ募集♪
+  URL: https://crowdworks.jp/public/jobs/13646799
+- 【フルリモート】オンラインサービスのインサイドセールス・商談業務委託
+  URL: https://crowdworks.jp/public/jobs/13633288
+- 【20分1,500円】整骨院・整体院・鍼灸院に通っている方へのオンラインインタビュー（通っている期間は問いません）
+  URL: https://crowdworks.jp/public/jobs/13645748
+- 【20分1,500円】整骨院・整体院・鍼灸院に以前通っていた方へのオンラインインタビュー（やめた理由は問いません）
+  URL: https://crowdworks.jp/public/jobs/13645749
+- 【帰国子女・海外長期滞在経験者歓迎】ネイティブに近い英語発音ができる日本語母語話者募集／AI学習用音声収録
+  URL: https://crowdworks.jp/public/jobs/13648108
+- 【未経験OK】動画編集で稼ぎたい方にピッタリのスタート案件！
+  URL: https://crowdworks.jp/public/jobs/13640749
+- SES業界経験者歓迎｜人材コーディネーター募集
+  URL: https://crowdworks.jp/public/jobs/13641635
+- 【初案件可】簡単なショート動画編集に携わっていただける編集者を募集！
+  URL: https://crowdworks.jp/public/jobs/13632571
+- 【完全在宅×高時給】完全リモートで動画編集作業！時給2,000円以上の実績あり★長期継続案件★
+  URL: https://crowdworks.jp/public/jobs/13646726
 - 【オンライン営業】BtoC向けSNS商品or営業ノウハウ商品の営業担者募集
   URL: https://crowdworks.jp/public/jobs/13647982
-- 「ワンルームでも、もっとおしゃれにできるかも」そんな一人暮らしの味方になる動画を、一緒に作りませんか?
-  URL: https://crowdworks.jp/public/jobs/13635628
-- 🐶【未経験OK】犬や猫に関するInstagram動画制作！
-  URL: https://crowdworks.jp/public/jobs/13655336
-- アイドルがミニゲームするショート動画の編集
-  URL: https://crowdworks.jp/public/jobs/13655341
-- 【完全在宅・未経験OK】データ入力＆チャット案内｜マニュアル・台本ありでスキマ時間に◎
-  URL: https://crowdworks.jp/public/jobs/13654396
-- 【ホテル巡り好きさん歓迎✨】トレンドホテルの魅力を届けるショート動画編集メンバー募集！｜丁寧なサポートあり
-  URL: https://crowdworks.jp/public/jobs/13654425
-- 【完全在宅・未経験OK】データ入力＆チャット案内｜マニュアル・台本ありでスキマ時間に◎
-  URL: https://crowdworks.jp/public/jobs/13654385
-- 【完全在宅・未経験OK】データ入力＆チャット案内｜マニュアル・台本ありでスキマ時間に◎
-  URL: https://crowdworks.jp/public/jobs/13654371
-- 【高単価・フルリモート】オンライン英語コーチ募集！【経験者歓迎】【副業/掛け持ちOK】
-  URL: https://crowdworks.jp/public/jobs/13511627
-- 電気工事の施工計画書などの書類作成／経験者の方
-  URL: https://crowdworks.jp/public/jobs/13513148
-- 【フルリモート／継続あり】英語を教えた経験のある方必見！今話題のオンライン英語コーチングサービスの英語講師募集
-  URL: https://crowdworks.jp/public/jobs/13511606
-- チャット対応（カスタマーサポート）
-  URL: https://crowdworks.jp/public/jobs/13652631
-- 【空き時間有効活用！リーモト対応可能なキャリア相談！月30万円以上を目指せる副業】
-  URL: https://crowdworks.jp/public/jobs/13654252
-- 【フルリモート／継続あり】業務委託｜英語コーチングサービスの英語講師大募集
-  URL: https://crowdworks.jp/public/jobs/13511612
-- 電気工事の図面作成業務／電気図作成・CAD実務経験者
-  URL: https://crowdworks.jp/public/jobs/13347491
-- 【口コミ募集】動画編集スクール受講経験者アンケート｜在宅・簡単回答
-  URL: https://crowdworks.jp/public/jobs/13654567
-- 【固定報酬 計7万円・1か月・39先】信用金庫・地方銀行の法人部署へのお電話（面談の日程調整）｜スクリプト・リスト支給
-  URL: https://crowdworks.jp/public/jobs/13654488
-- 【面談なし・未経験大歓迎】InstagramのDM送信スタッフ募集｜テンプレート完備・継続あり
-  URL: https://crowdworks.jp/public/jobs/13654504
-- 【継続案件／1本7,000円】日本文化、解説系YouTubeの動画編集者募集｜台本支給・有償テストあり
-  URL: https://crowdworks.jp/public/jobs/13654506
-- 【面談なし・未経験大歓迎】InstagramのDM送信スタッフ募集｜テンプレート完備・継続あり
-  URL: https://crowdworks.jp/public/jobs/13654505
-- 【完全在宅・副業OK】地域体験サービスLocalryの自治体向け営業｜初回ヒアリング・面談設定
-  URL: https://crowdworks.jp/public/jobs/13654450
-- 【東京】素敵な部屋を撮るのは好きですか？｜賃貸物件のルームツアー動画の撮影・編集（スマホ撮影・週1回から）
-  URL: https://crowdworks.jp/public/jobs/13654487
-- 【主婦の方大歓迎】事務サポート業務⭐️稼働時間自由、マニュアル完備
-  URL: https://crowdworks.jp/public/jobs/13654459
-- 【未経験からでも実力次第で昇給！】
-  URL: https://crowdworks.jp/public/jobs/13654420
-- 【在宅・スマホOK】ライバーさんの相談役マネージャー｜1日2〜3時間・主婦／副業の方歓迎・研修あり
-  URL: https://crowdworks.jp/public/jobs/13654433
-- 【音楽・楽器好き歓迎／在宅OK／ノルマなし】海外向け商品情報の入力サポート業務
-  URL: https://crowdworks.jp/public/jobs/13654427
-- 【長期継続】ASMRのVTuberの女性声優募集
-  URL: https://crowdworks.jp/public/jobs/13654382
-- 【完全在宅・未経験OK】データ入力＆チャット案内｜マニュアル・台本ありでスキマ時間に◎
-  URL: https://crowdworks.jp/public/jobs/13654394
-- 【ウインド ウェーブで輝こう！】ポケモンのVTuberの女性声優募集【長期継続】
-  URL: https://crowdworks.jp/public/jobs/13654372
-- 【楽天・継続】商品ページを構成から考えて作れるデザイナー様募集
-  URL: https://crowdworks.jp/public/jobs/13654341
-- 【動画編集歴ある方向け｜継続案件】ホテルステイ・ホカンス好き歓迎｜デイユース施設のPR動画編集
-  URL: https://crowdworks.jp/public/jobs/13654311
-- 回答を一件ずつ、見やすい表に＜アンケート集計を中心とした在宅データ入力＞
-  URL: https://crowdworks.jp/public/jobs/13654349
-- 【1本6,000円】YouTube動画の編集スタッフ募集！【長期継続あり】
-  URL: https://crowdworks.jp/public/jobs/13654676
-- 【初めての方大歓迎】ショート動画の編集
-  URL: https://crowdworks.jp/public/jobs/13654655
-- 【未経験歓迎・リモート】3つの質問で旅行先をおすすめする「気分診断」ページ作り（個人開発好きの方へ）
-  URL: https://crowdworks.jp/public/jobs/13654592
-- 【在宅・スキマ時間OK】20〜30代の悩みを調べる簡単リサーチ｜初心者歓迎・1日1〜2時間
-  URL: https://crowdworks.jp/public/jobs/13654625
-- 『指定情報のデータ入力・リスト更新作業』情報を集めて、使いやすい一覧に✨️
-  URL: https://crowdworks.jp/public/jobs/13654612
-- 【顔出し・台本あり・在宅】AI講座の動画の講師役
-  URL: https://crowdworks.jp/public/jobs/13654640
-- 有料占い利用者募集｜ココナラ・SNS占いで課金した方へ Google Meet 1時間インタビュー
-  URL: https://crowdworks.jp/public/jobs/13654530
-- 【口コミ募集】動画編集スクール受講経験者アンケート｜在宅・簡単回答
-  URL: https://crowdworks.jp/public/jobs/13654564
-- 【口コミ募集】Webデザインスクール受講経験者アンケート｜在宅・簡単回答
-  URL: https://crowdworks.jp/public/jobs/13654559
-- 【口コミ募集】プログラミングスクール受講経験者アンケート｜在宅・簡単回答
-  URL: https://crowdworks.jp/public/jobs/13654558
-- 【口コミ募集】AIスクール受講経験者アンケート｜在宅・簡単回答
-  URL: https://crowdworks.jp/public/jobs/13654569
-- 【本気でスキルを身につけたい方へ】SNSマーケティング事業のオンライン面談スタッフ募集！
-  URL: https://crowdworks.jp/public/jobs/13654540
-- 時給3,500円～｜完全在宅｜週4日以上｜1日4時間～｜採用スペシャリスト（スカウト送付〜採用面接まで）
-  URL: https://crowdworks.jp/public/jobs/13654508
-- 【現役大学生歓迎】大学受験・総合型選抜（推薦入試）向けSNSメディアの「運用・事業責任者候補」募集
-  URL: https://crowdworks.jp/public/jobs/13654479
-- 不動産広告の入力作業
-  URL: https://crowdworks.jp/public/jobs/13654398
+- 【完全在宅】平日週5日（11:00~17:00コアタイム）　法人向けカスタマーサクセスのお仕事
+  URL: https://crowdworks.jp/public/jobs/13654176
+- 【主婦さん・初心者ユーザー大歓迎！ 】無料スマホゲームを《1日３つプレイ》するだけ♫ ［実績になる][マニュアル付き]
+  URL: https://crowdworks.jp/public/jobs/13650397
+- 【これから動画編集で食べていきたいと考えている方！】ゲーム好き！初心者ok！VtuberのYouTube編集 学生・主婦 大歓迎
+  URL: https://crowdworks.jp/public/jobs/13634132
+- 【未経験OK】WEBデザイン講義を見て、かんたんな感想を書くお仕事です【実績になる！】
+  URL: https://crowdworks.jp/public/jobs/13657170
+- 【クリスマス🎅関連の動画ついつい見ちゃう！そんなあなたへ✨】未経験の方も歓迎！｜カット・テロップ作業のみ｜サポート体制◎
+  URL: https://crowdworks.jp/public/jobs/13658684
+- 【1本3000円】2ch不思議な話系YouTubeショート動画の編集！
+  URL: https://crowdworks.jp/public/jobs/13658687
 - 女性向け恋愛AI漫画のネーム・作画制作担当募集（商業案件）
   URL: https://crowdworks.jp/public/jobs/13654436
 - 【SNS制作はじめてOK・1件3,000円】医療や看護に関心のある方へ｜継続あり
   URL: https://crowdworks.jp/public/jobs/13652761
 - AIを活用した動画素材制作（fal.ai）
   URL: https://crowdworks.jp/public/jobs/13648904
-- AIを活用したレトロアニメ風動画の制作を教えていただける方募集｜オンライン個別指導・継続依頼あり
-  URL: https://crowdworks.jp/public/jobs/13642141
 - 【継続／有償トライアル】生成AI動画の作成／TikTokの広告ショート動画の作成
   URL: https://crowdworks.jp/public/jobs/13633201
-- 【1講座20,000円】婚活講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
-  URL: https://crowdworks.jp/public/jobs/13627752
+- 【1講座20,000円】薬剤師国試対策講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
+  URL: https://crowdworks.jp/public/jobs/13627750
   見送り理由: Stage1判定: 見送り（案件詳細の全文再評価で「対応不可（Knowledge判定）」に該当した）
-- ★訪問看護指定の書類作成
-  URL: https://crowdworks.jp/public/jobs/13137815
-  見送り理由: Stage1判定: 見送り（案件詳細の全文再評価で「対応不可（Knowledge判定）」に該当した）
-- カフェ業界もオンラインアシスタントも未経験でOK！パソコン・SNSの基本操作ができればスタートできます
-  URL: https://crowdworks.jp/public/jobs/13655310
-  見送り理由: Stage1判定: 見送り（案件詳細の全文再評価で「SNS運用代行」に該当した）
-- 【男女 大阪・神戸】未経験者大歓迎！ 1件3000円⭐︎ 美容関連の接客対応調査
-  URL: https://crowdworks.jp/public/jobs/13581089
-  見送り理由: Stage1判定: 見送り（案件詳細の全文再評価で「対応不可（Knowledge判定）」に該当した）
-- 未経験者大歓迎！ 1件3000円⭐︎ 薄毛クリニック関連の接客対応調査 【男女】
-  URL: https://crowdworks.jp/public/jobs/13588678
-  見送り理由: Stage1判定: 見送り（案件詳細の全文再評価で「対応不可（Knowledge判定）」に該当した）
-- 【男性】未経験者大歓迎！ 1件3000円⭐︎ 美容関連の接客対応調査
-  URL: https://crowdworks.jp/public/jobs/13581086
-  見送り理由: Stage1判定: 見送り（案件詳細の全文再評価で「対応不可（Knowledge判定）」に該当した）
-- 【家事/育児両立可能！】チャット対応だけ｜コピペ中心の入力業務◎
-  URL: https://crowdworks.jp/public/jobs/13654352
+- 【Notion好きな方大歓迎✨】業務マニュアル作成＆ナレッジ整理アシスタント募集！在宅副業／20代活躍中
+  URL: https://crowdworks.jp/public/jobs/13656653
   見送り理由: Stage1判定: 見送り（案件詳細の全文再評価で「条件不一致」に該当した）
-- ✨【CanvaもOK】旅行情報を発信するInstagram投稿のお仕事♪
-  URL: https://crowdworks.jp/public/jobs/13655331
-  見送り理由: Stage1判定: 見送り（案件詳細の全文再評価で「SNS運用代行」に該当した）
-- 【主婦・ママ歓迎】まずは7秒リールから！Canvaテンプレに文字を載せるだけの簡単作業／スキマ時間でOK
-  URL: https://crowdworks.jp/public/jobs/13654278
-  見送り理由: Stage1判定: 見送り（案件詳細の全文再評価で「対応不可（Knowledge判定）」に該当した）
-- 【1本8000円・量より質重視、副業さん歓迎】ラブコメ/悪役/いい話シナリオライターさん募集【継続案件】
-  URL: https://crowdworks.jp/public/jobs/13654441
-  見送り理由: Stage1判定: 見送り（案件詳細の全文再評価で「対応不可（Knowledge判定）」に該当した）
-- 【初心者歓迎！】コピペするだけのCanva画像作成＆恋愛ジャンルのSNS投稿のお仕事
-  URL: https://crowdworks.jp/public/jobs/13654360
-  見送り理由: Stage1判定: 見送り（案件詳細の全文再評価で「SNS運用代行」に該当した）
-- 🌸【20代〜30代歓迎】節約・暮らし系Instagramの投稿制作♪
-  URL: https://crowdworks.jp/public/jobs/13655328
+- 【未経験OK】忙しい朝を心地よくする暮らしのバナー制作☕
+  URL: https://crowdworks.jp/public/jobs/13658652
   見送り理由: Stage1判定: 見送り（必須ツール（Illustrator・Photoshop）がKnowledge上の使用可能ツールにないため）
-- 女性向けVlogのYouTubeサムネイル制作メンバー募集！(トライアルあり)
-  URL: https://crowdworks.jp/public/jobs/13654273
+- 🌟【20代〜30代歓迎】占い系Instagramの投稿制作スタッフ募集♪
+  URL: https://crowdworks.jp/public/jobs/13658691
+  見送り理由: Stage1判定: 見送り（必須ツール（Illustrator・Photoshop）がKnowledge上の使用可能ツールにないため）
+- 【1記事1,000円】約800文字でサクッと書ける♪毎日が少しラクになるAIの使い方の記事作成
+  URL: https://crowdworks.jp/public/jobs/13658658
+  見送り理由: Stage1判定: 見送り（案件詳細の全文再評価で「単価が低すぎる」に該当した）
+- 【素材支給・在宅作業】美容系のバナー画像を制作してくださる方募集！
+  URL: https://crowdworks.jp/public/jobs/13649038
   見送り理由: Stage1判定: 見送り（必須ツール（Photoshop）がKnowledge上の使用可能ツールにないため）
-- 【基本リモート】プロスポーツクラブの有料会員サイトを担当するWebプロジェクトマネージャー募集
-  URL: https://crowdworks.jp/public/jobs/13629202
-  見送り理由: Stage1判定: 見送り（案件詳細の全文再評価で「対応不可（Knowledge判定）」に該当した）
 
 ### 同一発注者の連番募集（集約）（11件）
 
-- 【1講座20,000円】モンテッソーリ講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
-  URL: https://crowdworks.jp/public/jobs/13627735
-  見送り理由: 同じテンプレートの連番募集のため代表案件（13627752）に集約
-- 【1講座20,000円】薬剤師国試対策講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
-  URL: https://crowdworks.jp/public/jobs/13627750
-  見送り理由: 同じテンプレートの連番募集のため代表案件（13627752）に集約
-- 【1講座20,000円】恋愛講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
-  URL: https://crowdworks.jp/public/jobs/13627741
-  見送り理由: 同じテンプレートの連番募集のため代表案件（13627752）に集約
 - 【1講座20,000円】夫婦関係講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
   URL: https://crowdworks.jp/public/jobs/13627747
-  見送り理由: 同じテンプレートの連番募集のため代表案件（13627752）に集約
+  見送り理由: 同じテンプレートの連番募集のため代表案件（13627750）に集約
+- 【1講座20,000円】恋愛講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
+  URL: https://crowdworks.jp/public/jobs/13627741
+  見送り理由: 同じテンプレートの連番募集のため代表案件（13627750）に集約
 - 【1講座20,000円】看護師国試対策講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
   URL: https://crowdworks.jp/public/jobs/13627738
-  見送り理由: 同じテンプレートの連番募集のため代表案件（13627752）に集約
-- 【1講座20,000円】美容講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
-  URL: https://crowdworks.jp/public/jobs/13627286
-  見送り理由: 同じテンプレートの連番募集のため代表案件（13627752）に集約
-- 【1講座20,000円】英語講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
-  URL: https://crowdworks.jp/public/jobs/13627277
-  見送り理由: 同じテンプレートの連番募集のため代表案件（13627752）に集約
-- 【1講座20,000円】転職支援講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
-  URL: https://crowdworks.jp/public/jobs/13627292
-  見送り理由: 同じテンプレートの連番募集のため代表案件（13627752）に集約
-- 【1講座20,000円】自己理解講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
-  URL: https://crowdworks.jp/public/jobs/13627291
-  見送り理由: 同じテンプレートの連番募集のため代表案件（13627752）に集約
+  見送り理由: 同じテンプレートの連番募集のため代表案件（13627750）に集約
+- 【1講座20,000円】婚活講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
+  URL: https://crowdworks.jp/public/jobs/13627752
+  見送り理由: 同じテンプレートの連番募集のため代表案件（13627750）に集約
+- 【1講座20,000円】モンテッソーリ講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
+  URL: https://crowdworks.jp/public/jobs/13627735
+  見送り理由: 同じテンプレートの連番募集のため代表案件（13627750）に集約
 - 【1講座20,000円】体質改善講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
   URL: https://crowdworks.jp/public/jobs/13627280
-  見送り理由: 同じテンプレートの連番募集のため代表案件（13627752）に集約
+  見送り理由: 同じテンプレートの連番募集のため代表案件（13627750）に集約
+- 【1講座20,000円】美容講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
+  URL: https://crowdworks.jp/public/jobs/13627286
+  見送り理由: 同じテンプレートの連番募集のため代表案件（13627750）に集約
 - 【1講座20,000円】ダイエット講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
   URL: https://crowdworks.jp/public/jobs/13627288
-  見送り理由: 同じテンプレートの連番募集のため代表案件（13627752）に集約
+  見送り理由: 同じテンプレートの連番募集のため代表案件（13627750）に集約
+- 【1講座20,000円】転職支援講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
+  URL: https://crowdworks.jp/public/jobs/13627292
+  見送り理由: 同じテンプレートの連番募集のため代表案件（13627750）に集約
+- 【1講座20,000円】自己理解講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
+  URL: https://crowdworks.jp/public/jobs/13627291
+  見送り理由: 同じテンプレートの連番募集のため代表案件（13627750）に集約
+- 【1講座20,000円】英語講座のカリキュラム作成者募集(AI活用可/設計未経験OK)
+  URL: https://crowdworks.jp/public/jobs/13627277
+  見送り理由: 同じテンプレートの連番募集のため代表案件（13627750）に集約
 
